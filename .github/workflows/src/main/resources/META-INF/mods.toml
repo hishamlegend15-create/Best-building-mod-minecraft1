@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/autobuilder/issues"
+
+[[mods]]
+modId="autobuilder"
+version="${file.jarVersion}"
+displayName="AutoBuilder"
+description='''
+AutoBuilder - The AI-powered automatic structure builder for Minecraft.
+Upload schematic files, analyze structures, and watch your builds come to life
+with realistic, human-like building behavior.
+'''
+logoFile="autobuilder.png"
+
+[[dependencies.autobuilder]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.autobuilder]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

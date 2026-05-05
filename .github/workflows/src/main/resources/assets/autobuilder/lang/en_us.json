@@ -1,0 +1,11 @@
+{
+  "item.autobuilder.autobuilder_wand": "AutoBuilder Wand",
+  "key.autobuilder.open_gui": "Open AutoBuilder",
+  "screen.autobuilder.title": "AutoBuilder",
+  "screen.autobuilder.upload": "Upload Schematic",
+  "screen.autobuilder.analyze": "Analyzing...",
+  "screen.autobuilder.build": "Build",
+  "screen.autobuilder.pause": "Pause",
+  "screen.autobuilder.resume": "Resume",
+  "screen.autobuilder.stop": "Stop"
+}
